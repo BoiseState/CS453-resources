@@ -1,5 +1,8 @@
 #!/bin/bash
 
+echo "Use clienti.sh!"
+exit
+
 Open()  { exec {fd}<>/dev/tcp/localhost/$(<port) ; }
 Close() { exec {fd}<&- ; }
 
@@ -22,4 +25,3 @@ exit
 Open
 echo exit >&$fd
 Close
-

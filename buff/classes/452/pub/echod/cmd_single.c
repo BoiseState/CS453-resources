@@ -5,7 +5,8 @@
 #include "error.h"
 
 static int echo(FPP *fpp, char *s) {
-  fprintf(fpp->w,"%s\n",s?s:"");
+  fprintf(fpp->w,"%s\n",s ? s : "");
+  fflush(fpp->w);
   return 0;
 }
 
